@@ -38,9 +38,9 @@ model the grader uses). Numbers are from the offline sim, not the graded run.
 | | net PnL | fills | coins | trips | win rate | max drawdown | hourly Sharpe* |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Clean Tide (final) | -0.024 SOL | 202 | 100 | 101 | 16.8% | 0.42% | -0.10 |
-| House momentum pilot | -9.387 SOL | 410 | 48 | 80 | 6.3% | 95.0% | — |
-| House reversion pilot | -4.016 SOL | 2316 | 198 | 424 | 26.2% | 48.9% | — |
-| House sniper pilot | -0.490 SOL | 847 | 353 | — | — | 5.3% | — |
+| House momentum pilot | -9.387 SOL | 410 | 48 | 80 | 6.3% | 95.0% | n/a |
+| House reversion pilot | -4.016 SOL | 2316 | 198 | 424 | 26.2% | 48.9% | n/a |
+| House sniper pilot | -0.490 SOL | 847 | 353 | n/a | — | 5.3% | n/a |
 
 \* Hourly Sharpe here is a local proxy: mean over standard deviation of hourly
 returns, trip PnL bucketed by close slot. The graded score is the house scorer's
@@ -54,11 +54,11 @@ round-trip fees.
 
 ## Layout
 
-- `main.ts` — entrypoint, run by the grader as `node /bot/main.ts`.
-- `strategy.ts` — the strategy (entry filter, exits, guardrail pacer).
-- `vendor/makefun-bot.ts` — the kit SDK shim, copied byte for byte as the kit
+- `main.ts`: entrypoint, run by the grader as `node /bot/main.ts`.
+- `strategy.ts`: the strategy (entry filter, exits, guardrail pacer).
+- `vendor/makefun-bot.ts`: the kit SDK shim, copied byte for byte as the kit
   instructs.
-- `STRATEGY.md` — the reasoning behind the parameters.
+- `STRATEGY.md`: the reasoning behind the parameters.
 
 ## License
 
